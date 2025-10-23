@@ -1,0 +1,3 @@
+2025-10-23 15:53:49.962 [main] INFO  rizki.gunawan.logging.LevelTest - Info
+2025-10-23 15:53:49.964 [main] WARN  rizki.gunawan.logging.LevelTest - Warn
+2025-10-23 15:53:49.964 [main] ERROR rizki.gunawan.logging.LevelTest - Error

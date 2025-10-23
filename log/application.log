@@ -1,0 +1,15 @@
+2025-10-23 16:13:47.292 [main] INFO  rizki.gunawan.logging.MyController [89fadc65-723f-42bd-85db-d5d812626c4b] - Controller postSomething
+2025-10-23 16:13:47.293 [main] INFO  rizki.gunawan.logging.MyService [89fadc65-723f-42bd-85db-d5d812626c4b] - Service createSomething
+2025-10-23 16:13:47.293 [main] INFO  rizki.gunawan.logging.MyRepository [89fadc65-723f-42bd-85db-d5d812626c4b] - Repository Save
+2025-10-23 16:14:18.112 [main] INFO  rizki.gunawan.logging.MyController [c502267e-c0ad-461d-a0ba-12c0e440e12b] - Controller postSomething
+2025-10-23 16:14:18.113 [main] INFO  rizki.gunawan.logging.MyService [c502267e-c0ad-461d-a0ba-12c0e440e12b] - Service createSomething
+2025-10-23 16:14:18.116 [main] INFO  rizki.gunawan.logging.MyRepository [c502267e-c0ad-461d-a0ba-12c0e440e12b] - Repository Save
+2025-10-23 16:14:20.291 [main] INFO  rizki.gunawan.logging.MyController [9ac5f7e7-6c07-43db-bd3e-51d036a58a45] - Controller postSomething
+2025-10-23 16:14:20.292 [main] INFO  rizki.gunawan.logging.MyService [9ac5f7e7-6c07-43db-bd3e-51d036a58a45] - Service createSomething
+2025-10-23 16:14:20.292 [main] INFO  rizki.gunawan.logging.MyRepository [9ac5f7e7-6c07-43db-bd3e-51d036a58a45] - Repository Save
+2025-10-23 16:14:21.771 [main] INFO  rizki.gunawan.logging.MyController [aed1b6c8-3423-4e2c-b27d-08b585089afe] - Controller postSomething
+2025-10-23 16:14:21.772 [main] INFO  rizki.gunawan.logging.MyService [aed1b6c8-3423-4e2c-b27d-08b585089afe] - Service createSomething
+2025-10-23 16:14:21.772 [main] INFO  rizki.gunawan.logging.MyRepository [aed1b6c8-3423-4e2c-b27d-08b585089afe] - Repository Save
+2025-10-23 16:14:23.139 [main] INFO  rizki.gunawan.logging.MyController [232560da-6181-444e-b4dc-56d74f9bfbcf] - Controller postSomething
+2025-10-23 16:14:23.140 [main] INFO  rizki.gunawan.logging.MyService [232560da-6181-444e-b4dc-56d74f9bfbcf] - Service createSomething
+2025-10-23 16:14:23.140 [main] INFO  rizki.gunawan.logging.MyRepository [232560da-6181-444e-b4dc-56d74f9bfbcf] - Repository Save

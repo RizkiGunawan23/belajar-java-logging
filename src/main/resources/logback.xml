@@ -1,0 +1,63 @@
+<configuration>
+    <!-- Atribut level mengatur minimum level yang bisa muncul. -->
+    <!-- Di bawah ini adalah level-level log yang tersedia, mulai dari tertinggi ke terendah. -->
+    <!-- error -->
+    <!-- warn -->
+    <!-- info -->
+    <!-- debug -->
+    <!-- trace -->
+
+    <!-- Mengatur untuk level logging di file dengan package rizki.gunawan -->
+    <!-- Logger ini juga tidak ada konfigurasi mengenai appender, karena apa yang ditulis di root akan diturunkan ke
+    child. -->
+    <!-- Semua appender-ref di root akan diturunkan ke sini. -->
+    <!-- Logger juga bisa diatur mengenai appender secara spesifik di sini. -->
+    <logger name="rizki.gunawan" level="info" />
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Log akan disimpan ke dalam path log/application.log di root project (sejajar pom.xml), bukan di package
+    tertentu. -->
+    <!-- <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>log/application.log</file>
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender> -->
+
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>log/application.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <!-- Rollover setiap jam. -->
+            <!-- Di sini juga mengatur ada %i untuk handle jika di jam tersebut ada lebih dari satu file log. Nantinya
+            akan ada nomor iterasinya. -->
+            <fileNamePattern>log/application-%d{yyyy-MM-dd-HH}.%i.log</fileNamePattern>
+            <!-- Setiap file max 100 MB. -->
+            <maxFileSize>100MB</maxFileSize>
+            <!-- Simpan log selama 365 hari. -->
+            <maxHistory>365</maxHistory>
+            <!-- Total size semua file log maksimal 20 GB. -->
+            <!-- Jika sudah mencapai batas ini, file log yang paling lama akan dihapus. -->
+            <totalSizeCap>20GB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <!-- %d -> mengambil date -->
+            <!-- %thread -> mengambil nama thread -->
+            <!-- %level -> mengambil level log -->
+            <!-- %logger{36} -> mengambil nama logger dengan panjang maksimum 36 karakter -->
+            <!-- %X{requestId} -> mengambil nilai dari MDC dengan key requestId -->
+            <!-- %msg -> mengambil pesan log -->
+            <!-- %n -> mengambil karakter baris baru -->
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} [%X{requestId}] - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="warn">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="FILE" />
+    </root>
+</configuration>
